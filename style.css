@@ -1,0 +1,30 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', sans-serif;
+    height: 100vh;
+    background-color: rgb(112, 35, 205);
+    
+}
+h1 {
+    text-align: center;
+    color:rgb(255, 0, 0)
+    
+
+}
+img {
+    align-items: center;
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+
+}
+h2 {
+    text-decoration: underline;
+}
+div {
+    background-color: aqua;
+    height: 50;
+    padding: auto;
+    border: radius 2px;;
+}
